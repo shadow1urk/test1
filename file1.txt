@@ -1,6 +1,1 @@
-test1 test2
-<<<<<<< HEAD
-test3 test4 test5
-=======
 test3 test4 test5 test6
->>>>>>> 12773a755d60c363d208b17a4f0224a478e1070f
